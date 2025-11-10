@@ -9,7 +9,7 @@
 <body>
   <div class="container">
     <h1>Bem-vindo à sua rotina de estudos</h1>
-    <button id="verCursos">Ver Cronograma</button>
+    <button id="verCronograma">Ver Cronograma</button>
   </div>
 
   <!-- Área de Cronograma -->
@@ -91,34 +91,6 @@
 
     <footer>💻 Miguel C.A – Plataforma de Estudos © 2025</footer>
   </div>
-
-  <script>
-    const verCursos = document.getElementById("verCursos");
-    const cronograma = document.getElementById("cronograma");
-    const fechar = document.getElementById("fecharCronograma");
-    const abrirVendas = document.getElementById("abrirVendas");
-    const vendas = document.getElementById("vendas");
-    const fecharVendas = document.getElementById("fecharVendas");
-
-    verCursos.addEventListener("click", () => {
-      cronograma.style.display = "block";
-      document.body.style.overflow = "hidden";
-    });
-
-    fechar.addEventListener("click", () => {
-      cronograma.style.display = "none";
-      document.body.style.overflow = "auto";
-    });
-
-    abrirVendas.addEventListener("click", () => {
-      vendas.style.display = "block";
-      cronograma.style.display = "none";
-    });
-
-    fecharVendas.addEventListener("click", () => {
-      vendas.style.display = "none";
-      cronograma.style.display = "block";
-    });
-  </script>
 </body>
+ <script src="scripts.js"></script>
 </html>
